@@ -1,0 +1,1717 @@
+/* CYBER PHOENIX — GOLD ALPHABET / BLUE SELECTED LETTER */
+
+div.alphaPicker-fixed button {
+    color: #ffd65a !important;
+    text-shadow: 0 0 4px rgba(255,214,90,.4) !important;
+}
+
+div.alphaPicker-fixed button:focus,
+div.alphaPicker-fixed button:focus-visible,
+div.alphaPicker-fixed button.alphaPickerButton-selected {
+    color: #35cfff !important;
+    -webkit-text-fill-color: #35cfff !important;
+    background: rgba(0, 191, 255, 0.25) !important;
+    text-shadow: 0 0 8px #00bfff,
+                 0 0 16px #007bff !important;
+}
+/* ============================================================
+   CYBER PHOENIX — ALPHABETICAL INDEX
+   Gold letters • Electric blue selected letter
+   ============================================================ */
+
+/* All alphabetical letters */
+div.alphaPickerRow-vertical button {
+    color: #ffd65a !important;
+    text-shadow: 0 0 4px rgba(255,214,90,.35);
+}
+
+/* Selected alphabetical letter */
+.alphaPickerButton-selected {
+    color: #35cfff !important;
+    -webkit-text-fill-color: #35cfff !important;
+    background-color: rgba(53,207,255,.20) !important;
+    text-shadow:
+        0 0 6px #35cfff,
+        0 0 14px rgba(53,207,255,.85) !important;
+}
+/* ======================================================================== CYBER PHOENIX 4.0 — SAFE FOUNDATION Forged in Fire • Refined in Gold Paste this entire file into Emby Custom CSS. This first build intentionally does NOT change page/card layout, title backdrops, dialogs, poster sizing, or the video player. ======================================================================== */ /* =====F=================================================================== 01 — DESIGN TOKENS ======================================================================== */ :root { --cp-black: #080808; --cp-black-soft: #11100d; --cp-surface: #1a1812; --cp-gold: #ffd65a; --cp-gold-soft: #ffe4a0; --cp-gold-muted: #c99f45; --cp-text: #f5edd3; --cp-muted: #b8ad8c; --cp-border: rgba(255, 214, 90, 0.19); --cp-border-strong: rgba(255, 214, 90, 0.42); --cp-glow: rgba(255, 190, 35, 0.18); --cp-font: "Segoe UI Variable", Inter, "Segoe UI", system-ui, sans-serif; --cp-speed: 180ms; } /* ======================================================================== 02 — GLOBAL TYPE & COLOR No background image, page container, or layout rules live here. ======================================================================== */ body { color: var(--cp-text); font-family: var(--cp-font); font-size: 15px; line-height: 1.55; } a { color: var(--cp-gold-soft); } a:hover, a:focus { color: var(--cp-gold); } ::selection { background: rgba(255, 214, 90, 0.28); color: #fff; } .secondaryText, .fieldDescription, .itemMiscInfo, .itemMiscInfo span, .overview, .itemOverview { color: var(--cp-muted); } /* ======================================================================== 03 — TYPOGRAPHY ======================================================================== */ h1, h2, h3, .pageTitle, .sectionTitle { color: var(--cp-text); font-family: var(--cp-font); font-weight: 650; letter-spacing: 0.04em; } h1, .pageTitle { letter-spacing: 0.07em; text-transform: uppercase; } h2, .sectionTitle { color: var(--cp-gold-soft); text-transform: uppercase; } /* ======================================================================== 04 — HEADER & NAVIGATION Cosmetic changes only: no sizing, positioning, or drawer behavior. ======================================================================== */ .skinHeader,
+.skinHeader-withBackground {
+
+    background:
+        linear-gradient(
+            to bottom,
+            rgba(8,8,8,.96) 0%,
+            rgba(8,8,8,.75) 45%,
+            rgba(8,8,8,.30) 75%,
+            transparent 100%
+        ) !important;
+
+    border-bottom: none !important;
+}
+ .navMenuOption { border-left: 2px solid transparent; color: var(--cp-muted); transition: background-color var(--cp-speed) ease, border-color var(--cp-speed) ease, color var(--cp-speed) ease; } .navMenuOption:hover { background-color: rgba(255, 214, 90, 0.08); color: var(--cp-gold-soft); } .navMenuOption-selected, .navMenuOption-selected:hover { background-color: rgba(255, 214, 90, 0.12); border-left-color: var(--cp-gold); color: var(--cp-gold); } /* ======================================================================== 05 — BUTTONS & FORM CONTROLS ======================================================================== */ .emby-button, .button-submit, .raised, .fab { background-color: var(--cp-surface); border: 1px solid var(--cp-border); color: var(--cp-gold-soft); font-family: var(--cp-font); font-weight: 600; transition: background-color var(--cp-speed) ease, border-color var(--cp-speed) ease, box-shadow var(--cp-speed) ease, color var(--cp-speed) ease; } .emby-button:hover, .raised:hover, .fab:hover { background-color: #282316; border-color: var(--cp-border-strong); box-shadow: 0 5px 16px var(--cp-glow); color: #fff1be; } .button-submit { background-color: var(--cp-gold-muted); border-color: var(--cp-gold-soft); color: #171004; } .button-submit:hover { background-color: var(--cp-gold); box-shadow: 0 5px 18px var(--cp-glow); color: #171004; } .emby-input, .emby-textarea, select.emby-select { background-color: rgba(10, 10, 9, 0.78); border-color: var(--cp-border); color: var(--cp-text); } .emby-input:focus, .emby-textarea:focus, select.emby-select:focus { border-color: var(--cp-gold-muted); box-shadow: 0 0 0 2px rgba(255, 214, 90, 0.13); } /* ======================================================================== 06 — SCROLLBARS & ACCESSIBILITY ======================================================================== */ * { scrollbar-color: var(--cp-gold-muted) var(--cp-black); scrollbar-width: thin; } ::-webkit-scrollbar { width: 10px; height: 10px; } ::-webkit-scrollbar-track { background: var(--cp-black); } ::-webkit-scrollbar-thumb { background: linear-gradient(180deg, #74521b, var(--cp-gold-muted), #74521b); border: 2px solid var(--cp-black); border-radius: 99px; } ::-webkit-scrollbar-thumb:hover { background: var(--cp-gold); } :focus-visible { outline: 2px solid var(--cp-gold); outline-offset: 2px; } @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; } } /* ======================================================================== NEXT SAFE MODULES 07 Logo | 08 Poster Hover | 09 Detail-Page Backdrops | 10 Glass Dialogs ======================================================================== */ /*========================================================== CYBER NEON 3.0 PERSONAL LOGO INTEGRATION Emby 4.9.5 Compatible ==========================================================*/ /* Sidebar header area */ .navDrawerHeader{ height:130px; padding:18px !important; display:flex; justify-content:center; align-items:center; } /* Logo */ .navDrawerHeader::before{ content:""; width:100%; height:100%; background-image: url("https://i.imgur.com/LOcyu0T.png"); background-repeat:no-repeat; background-position:center; background-size:contain; border-radius: 22px; background-color: rgba(10,14,22,.65); border: 1px solid rgba(0,245,255,.18); box-shadow: 0 0 25px rgba(0,245,255,.20), inset 0 0 25px rgba(0,245,255,.08); backdrop-filter: blur(18px); transition: .3s ease; } /* Logo glow */ .navDrawerHeader:hover::before{ transform: scale(1.03); border-color: rgba(0,245,255,.5); box-shadow: 0 0 40px rgba(0,245,255,.35), inset 0 0 30px rgba(0,245,255,.12); } /* Hide the original Emby header contents if needed */ .navDrawerHeader > *{ display:none; } /*
+/* 
+================================================================================================================================================
+   CYBER PHOENIX 4.0
+   MODULE 07 — PHOENIX NAVIGATION SYSTEM
+   Premium Floating Sidebar Hover
+   ======================================================================== */
+
+/* Drawer */
+.mainDrawer {
+
+    background:
+        linear-gradient(
+            180deg,
+            rgba(12,12,10,.97),
+            rgba(8,8,8,.98)
+        );
+
+    border-right:1px solid rgba(255,214,90,.12);
+
+    box-shadow:
+        inset -1px 0 0 rgba(255,214,90,.05),
+        10px 0 35px rgba(0,0,0,.45);
+}
+
+
+/* Navigation container */
+.mainDrawer-scrollContainer {
+
+    padding-top:12px;
+    padding-bottom:18px;
+}
+
+
+/* ============================================================
+   SIDEBAR MENU ITEMS
+   ============================================================ */
+
+.navMenuOption {
+
+    position:relative;
+
+    margin:8px 12px;
+
+    padding:15px 18px !important;
+
+    border-radius:16px;
+
+    border:1px solid transparent !important;
+
+    background:rgba(255,255,255,.015);
+
+    color:var(--cp-muted);
+
+    font-weight:600;
+
+    letter-spacing:.05em;
+
+    overflow:hidden;
+
+    transform:translateX(0);
+
+    transition:
+        transform .28s cubic-bezier(.2,.8,.2,1),
+        background .28s ease,
+        border-color .28s ease,
+        color .28s ease,
+        box-shadow .28s ease;
+}
+
+
+/* ============================================================
+   GOLD LIGHT SWEEP
+   ============================================================ */
+
+.navMenuOption::after {
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+    bottom:0;
+
+    left:-120%;
+
+    width:80%;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            rgba(255,214,90,.14),
+            transparent
+        );
+
+    transform:skewX(-20deg);
+
+    transition:left .45s ease;
+
+    pointer-events:none;
+}
+
+
+/* ============================================================
+   HOVER EFFECT
+   ============================================================ */
+
+.navMenuOption:hover {
+
+    transform:translateX(8px);
+
+    color:var(--cp-gold) !important;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(255,214,90,.15),
+            rgba(255,214,90,.045),
+            transparent
+        );
+
+    border-color:
+        rgba(255,214,90,.30) !important;
+
+    box-shadow:
+        0 0 10px rgba(255,214,90,.08),
+        0 0 22px rgba(255,214,90,.13),
+        inset 0 0 15px rgba(255,214,90,.04);
+
+}
+
+
+/* Light sweep animation */
+
+.navMenuOption:hover::after {
+
+    left:140%;
+
+}
+
+
+/* ============================================================
+   GOLD LEFT ACCENT
+   ============================================================ */
+
+.navMenuOption::before {
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    top:14%;
+
+    width:3px;
+
+    height:72%;
+
+    border-radius:50px;
+
+    background:transparent;
+
+    box-shadow:none;
+
+    transition:
+        background .25s ease,
+        box-shadow .25s ease,
+        height .25s ease;
+}
+
+
+.navMenuOption:hover::before {
+
+    height:78%;
+
+    background:var(--cp-gold);
+
+    box-shadow:
+        0 0 6px var(--cp-gold),
+        0 0 14px rgba(255,214,90,.65);
+
+}
+
+
+/* ============================================================
+   ICON HOVER
+   ============================================================ */
+
+.navMenuOption i {
+
+    margin-right:14px;
+
+    color:var(--cp-gold-muted);
+
+    transition:
+        color .25s ease,
+        transform .25s ease,
+        filter .25s ease;
+}
+
+
+.navMenuOption:hover i {
+
+    color:var(--cp-gold);
+
+    transform:
+        scale(1.12)
+        translateX(2px);
+
+    filter:
+        drop-shadow(0 0 5px rgba(255,214,90,.65));
+
+}
+
+
+/* ============================================================
+   SELECTED MENU ITEM
+   ============================================================ */
+
+.navMenuOption-selected {
+
+    color:#fff !important;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(255,214,90,.22),
+            rgba(255,214,90,.07),
+            transparent
+        ) !important;
+
+    border-color:
+        rgba(255,214,90,.48) !important;
+
+    box-shadow:
+        0 0 12px rgba(255,214,90,.12),
+        0 0 25px rgba(255,214,90,.18),
+        inset 0 0 18px rgba(255,214,90,.05);
+
+    transform:translateX(10px);
+
+}
+
+
+/* Selected accent */
+
+.navMenuOption-selected::before {
+
+    height:82%;
+
+    background:var(--cp-gold);
+
+    box-shadow:
+        0 0 7px var(--cp-gold),
+        0 0 16px rgba(255,214,90,.75);
+
+}
+
+
+/* Selected icon */
+
+.navMenuOption-selected i {
+
+    color:var(--cp-gold);
+
+    filter:
+        drop-shadow(0 0 5px rgba(255,214,90,.55));
+
+}
+
+
+/* Selected + hover */
+
+.navMenuOption-selected:hover {
+
+    transform:translateX(12px);
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(255,214,90,.27),
+            rgba(255,214,90,.09),
+            transparent
+        ) !important;
+
+    border-color:
+        rgba(255,214,90,.60) !important;
+
+    box-shadow:
+        0 0 15px rgba(255,214,90,.16),
+        0 0 30px rgba(255,214,90,.22),
+        inset 0 0 20px rgba(255,214,90,.06);
+
+}
+
+
+/* ============================================================
+   MENU SPACING
+   ============================================================ */
+
+.navMenuOption + .navMenuOption {
+
+    margin-top:12px;
+
+}
+
+
+/* ============================================================
+   KEYBOARD FOCUS
+   ============================================================ */
+
+.navMenuOption:focus-visible {
+
+    outline:none;
+
+    border-color:
+        rgba(255,214,90,.55) !important;
+
+    box-shadow:
+        0 0 0 2px rgba(255,214,90,.12),
+        0 0 20px rgba(255,214,90,.20);
+
+}
+
+
+/* ============================================================
+   CYBER PHOENIX 4.0
+   TITLE UNDERLINE FLARE
+   ============================================================ */
+
+/* Main page titles */
+.pageTitle,
+h1.pageTitle {
+
+    position:relative;
+
+    display:inline-block;
+
+    padding-bottom:10px;
+
+}
+
+
+/* Gold underline */
+.pageTitle::after,
+h1.pageTitle::after {
+
+    content:"";
+
+    position:absolute;
+
+    left:8%;
+
+    right:8%;
+
+    bottom:0;
+
+    height:2px;
+
+    border-radius:50px;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            rgba(255,214,90,.20),
+            var(--cp-gold),
+            rgba(255,228,160,.95),
+            var(--cp-gold),
+            rgba(255,214,90,.20),
+            transparent
+        );
+
+    box-shadow:
+        0 0 4px rgba(255,214,90,.65),
+        0 0 10px rgba(255,214,90,.40),
+        0 0 22px rgba(255,214,90,.20);
+
+    transform-origin:center;
+
+    transition:
+        opacity .3s ease,
+        box-shadow .3s ease;
+
+}
+
+
+/* Larger atmospheric flare beneath title */
+.pageTitle::before,
+h1.pageTitle::before {
+
+    content:"";
+
+    position:absolute;
+
+    left:18%;
+
+    right:18%;
+
+    bottom:-5px;
+
+    height:10px;
+
+    background:
+        radial-gradient(
+            ellipse,
+            rgba(255,214,90,.30) 0%,
+            rgba(255,214,90,.12) 30%,
+            transparent 72%
+        );
+
+    filter:blur(4px);
+
+    pointer-events:none;
+
+}
+
+
+/* ============================================================
+   SECTION TITLES
+   ============================================================ */
+
+.sectionTitle {
+
+    position:relative;
+
+    display:inline-block;
+
+    padding-bottom:8px;
+
+}
+
+
+.sectionTitle::after {
+
+    content:"";
+
+    position:absolute;
+
+    left:5%;
+
+    right:5%;
+
+    bottom:0;
+
+    height:2px;
+
+    border-radius:50px;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            var(--cp-gold-muted),
+            var(--cp-gold),
+            var(--cp-gold-muted),
+            transparent
+        );
+
+    box-shadow:
+        0 0 5px rgba(255,214,90,.55),
+        0 0 14px rgba(255,214,90,.28);
+
+}
+
+
+.sectionTitle::before {
+
+    content:"";
+
+    position:absolute;
+
+    left:25%;
+
+    right:25%;
+
+    bottom:-4px;
+
+    height:8px;
+
+    background:
+        radial-gradient(
+            ellipse,
+            rgba(255,214,90,.25),
+            transparent 70%
+        );
+
+    filter:blur(4px);
+
+    pointer-events:none;
+
+}
+```
+
+```css
+/* ========================================================================
+   CYBER PHOENIX 4.0
+   MODULE 08 — CINEMATIC DETAIL BACKDROP
+   Movie / TV Detail Pages
+   ======================================================================== */
+
+/* Detail page cinematic background */
+.layout-desktop .detailPageWrapper,
+.layout-tv .detailPageWrapper {
+
+    position:relative;
+
+    background-color:#080808;
+
+}
+
+
+/* Movie / TV backdrop layer */
+.detailPageWrapper .itemBackdrop {
+
+    opacity:.34;
+
+    filter:
+        brightness(.42)
+        saturate(.85)
+        blur(0px);
+
+}
+
+
+/* Dark cinematic overlay */
+.detailPageWrapper .itemBackdrop::after {
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+
+        linear-gradient(
+            90deg,
+            rgba(8,8,8,.98) 0%,
+            rgba(8,8,8,.78) 30%,
+            rgba(8,8,8,.45) 55%,
+            rgba(8,8,8,.82) 100%
+        ),
+
+        linear-gradient(
+            180deg,
+            rgba(8,8,8,.18) 0%,
+            rgba(8,8,8,.35) 55%,
+            rgba(8,8,8,1) 100%
+        );
+
+    pointer-events:none;
+
+}
+
+
+/* Cinematic atmosphere */
+.detailPageWrapper::before {
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+    left:0;
+    right:0;
+
+    height:55vh;
+
+    pointer-events:none;
+
+    background:
+        radial-gradient(
+            ellipse at 55% 30%,
+            rgba(255,214,90,.07),
+            transparent 55%
+        );
+
+    z-index:0;
+
+}
+
+
+/* Keep detail content above backdrop */
+.detailPageWrapper > * {
+
+    position:relative;
+
+    z-index:1;
+
+}
+
+
+/* Poster cinematic glow */
+.detailPageWrapper .cardImageContainer {
+
+    box-shadow:
+        0 0 0 1px rgba(255,214,90,.18),
+        0 12px 35px rgba(0,0,0,.65);
+
+    transition:
+        box-shadow .3s ease,
+        transform .3s ease;
+
+}
+
+
+.detailPageWrapper .cardImageContainer:hover {
+
+    box-shadow:
+        0 0 0 2px rgba(255,214,90,.65),
+        0 0 25px rgba(255,214,90,.22),
+        0 15px 40px rgba(0,0,0,.75);
+
+    transform:translateY(-3px);
+
+}
+
+
+/* Detail page title enhancement */
+.detailPageWrapper .itemName {
+
+    text-shadow:
+        0 2px 8px rgba(0,0,0,.85),
+        0 0 18px rgba(255,214,90,.08);
+
+}
+
+
+/* ========================================================================
+   SUBTLE PHOENIX GOLD ATMOSPHERE
+   ======================================================================== */
+
+.detailPageWrapper .itemName::after {
+
+    content:"";
+
+    display:block;
+
+    width:70%;
+
+    max-width:420px;
+
+    height:2px;
+
+    margin-top:10px;
+
+    border-radius:50px;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            var(--cp-gold-muted),
+            var(--cp-gold),
+            var(--cp-gold-muted),
+            transparent
+        );
+
+    box-shadow:
+        0 0 5px rgba(255,214,90,.45),
+        0 0 16px rgba(255,214,90,.20);
+
+}
+/* ========================================================================
+   CYBER PHOENIX 4.0
+   MODULE 09 — PHOENIX CINEMATIC POSTER HOVER
+   Deep Gold • Blue Energy • Sparks • Light Sweep
+   ======================================================================== */
+
+
+/* ============================================================
+   09.1 — POSTER FOUNDATION
+   ============================================================ */
+
+.card {
+    perspective: 900px;
+}
+
+.cardBox {
+    position: relative;
+    overflow: visible !important;
+
+    transform:
+        translateY(0)
+        scale(1);
+
+    transition:
+        transform .38s cubic-bezier(.2,.8,.2,1),
+        filter .38s ease;
+}
+
+
+/* Poster itself */
+
+.cardImageContainer {
+    position: relative;
+
+    border: 1px solid rgba(201,159,69,.24) !important;
+
+    border-radius: 10px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 0 0 1px rgba(201,159,69,.08),
+        0 8px 24px rgba(0,0,0,.48);
+
+    transition:
+        border-color .38s ease,
+        box-shadow .38s ease,
+        transform .38s ease;
+}
+
+
+/* ============================================================
+   09.2 — DEEP METALLIC GOLD FRAME
+   ============================================================ */
+
+.cardImageContainer::before {
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    z-index:5;
+
+    pointer-events:none;
+
+    border:1px solid transparent;
+
+    border-radius:inherit;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255,228,160,.82),
+            rgba(201,159,69,.42) 28%,
+            rgba(120,78,18,.18) 55%,
+            rgba(255,214,90,.55) 78%,
+            rgba(255,241,176,.72)
+        ) border-box;
+
+    -webkit-mask:
+        linear-gradient(#000 0 0) padding-box,
+        linear-gradient(#000 0 0);
+
+    -webkit-mask-composite:xor;
+
+    mask-composite:exclude;
+
+    opacity:0;
+
+    box-shadow:
+        0 0 8px rgba(201,159,69,.30),
+        0 0 18px rgba(255,190,35,.16);
+
+    transition:
+        opacity .32s ease,
+        box-shadow .38s ease;
+}
+
+
+/* ============================================================
+   09.3 — MOVING GOLD LIGHT SWEEP
+   ============================================================ */
+
+.cardImageContainer::after {
+
+    content:"";
+
+    position:absolute;
+
+    top:-20%;
+
+    left:-90%;
+
+    width:55%;
+
+    height:140%;
+
+    z-index:6;
+
+    pointer-events:none;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent 0%,
+            rgba(255,228,160,.04) 25%,
+            rgba(255,241,176,.34) 50%,
+            rgba(255,214,90,.10) 70%,
+            transparent 100%
+        );
+
+    transform:
+        skewX(-18deg);
+
+    opacity:0;
+}
+
+
+/* ============================================================
+   09.4 — POSTER HOVER
+   ============================================================ */
+
+.card:hover .cardBox {
+
+    transform:
+        translateY(-7px)
+        scale(1.035);
+
+    filter:
+        drop-shadow(0 8px 14px rgba(0,0,0,.48))
+        drop-shadow(0 0 7px rgba(31,240,255,.10))
+        drop-shadow(0 0 11px rgba(201,159,69,.16));
+}
+
+
+.card:hover .cardImageContainer {
+
+    border-color:
+        rgba(201,159,69,.72) !important;
+
+    box-shadow:
+
+        0 0 0 1px rgba(201,159,69,.34),
+
+        0 0 7px rgba(201,159,69,.42),
+
+        0 0 17px rgba(255,190,35,.24),
+
+        0 0 28px rgba(31,240,255,.10),
+
+        0 14px 32px rgba(0,0,0,.70);
+
+}
+
+
+/* Activate metallic frame */
+
+.card:hover .cardImageContainer::before {
+
+    opacity:1;
+
+    box-shadow:
+
+        0 0 6px rgba(201,159,69,.50),
+
+        0 0 15px rgba(255,190,35,.22),
+
+        0 0 24px rgba(31,240,255,.08);
+
+}
+
+
+/* Trigger light sweep */
+
+.card:hover .cardImageContainer::after {
+
+    opacity:1;
+
+    animation:
+        cpPosterSweep .72s cubic-bezier(.2,.8,.2,1) forwards;
+}
+
+
+/* ============================================================
+   09.5 — GOLD SPARK FIELD
+   ============================================================ */
+
+.cardBox::before {
+
+    content:"";
+
+    position:absolute;
+
+    inset:-18px;
+
+    z-index:-1;
+
+    pointer-events:none;
+
+    opacity:0;
+
+    background:
+
+        radial-gradient(
+            circle at 12% 82%,
+            rgba(255,228,160,.95) 0 1px,
+            transparent 2px
+        ),
+
+        radial-gradient(
+            circle at 20% 62%,
+            rgba(255,214,90,.82) 0 1.2px,
+            transparent 2.4px
+        ),
+
+        radial-gradient(
+            circle at 31% 91%,
+            rgba(201,159,69,.95) 0 1px,
+            transparent 2px
+        ),
+
+        radial-gradient(
+            circle at 46% 70%,
+            rgba(255,241,176,.90) 0 1.2px,
+            transparent 2.5px
+        ),
+
+        radial-gradient(
+            circle at 58% 88%,
+            rgba(255,214,90,.78) 0 1px,
+            transparent 2px
+        ),
+
+        radial-gradient(
+            circle at 73% 63%,
+            rgba(201,159,69,.90) 0 1.1px,
+            transparent 2.3px
+        ),
+
+        radial-gradient(
+            circle at 84% 82%,
+            rgba(255,228,160,.95) 0 1px,
+            transparent 2px
+        ),
+
+        radial-gradient(
+            circle at 93% 55%,
+            rgba(255,214,90,.75) 0 1px,
+            transparent 2px
+        );
+
+    filter:
+        drop-shadow(0 0 3px rgba(255,214,90,.65))
+        drop-shadow(0 0 7px rgba(201,159,69,.28));
+
+    transform:
+        translateY(12px)
+        scale(.96);
+}
+
+
+/* Spark activation */
+
+.card:hover .cardBox::before {
+
+    opacity:.92;
+
+    animation:
+        cpEmberRise 1.55s ease-out infinite,
+        cpEmberFlicker .72s ease-in-out infinite alternate;
+}
+/* =========================================================
+   CYBER PHOENIX — ELECTRIC BLUE BAR OUTLINE
+   ========================================================= */
+
+.itemsViewSettingsContainer {
+    border: 1px solid rgba(53, 207, 255, 0.85) !important;
+    border-radius: 10px !important;
+
+    box-shadow:
+        0 0 5px rgba(53, 207, 255, 0.45),
+        0 0 12px rgba(53, 207, 255, 0.22),
+        inset 0 0 6px rgba(53, 207, 255, 0.08) !important;
+}
+/* =========================================================
+   CYBER PHOENIX — ELECTRIC BLUE TAB BAR GLOW
+   Suggestions • Trailers • Playlists
+   ========================================================= */
+
+.emby-tabs {
+    position: relative !important;
+    border-radius: 10px !important;
+
+    background: linear-gradient(
+        90deg,
+        rgba(15, 65, 105, 0.32),
+        rgba(25, 145, 210, 0.20),
+        rgba(15, 65, 105, 0.32)
+    ) !important;
+
+    box-shadow:
+        0 0 8px rgba(53, 207, 255, 0.28),
+        0 0 20px rgba(53, 207, 255, 0.16),
+        inset 0 0 10px rgba(53, 207, 255, 0.10) !important;
+
+    border: 1px solid rgba(53, 207, 255, 0.35) !important;
+}
+
+/* Electric-blue tab text on hover */
+.emby-tabs .emby-tab-button:hover {
+    color: #35cfff !important;
+    text-shadow:
+        0 0 5px rgba(53, 207, 255, 0.8),
+        0 0 12px rgba(53, 207, 255, 0.4) !important;
+}
+
+/* Blue glow for the selected tab */
+.emby-tabs .emby-tab-button-active {
+    color: #8ceaff !important;
+    text-shadow:
+        0 0 6px rgba(53, 207, 255, 0.85),
+        0 0 14px rgba(53, 207, 255, 0.45) !important;
+}
+/* =========================================================
+   CYBER PHOENIX — RESTORE ELECTRIC BLUE SIDEBAR ICONS
+   ========================================================= */
+
+/* Default sidebar icons — electric blue */
+.mainDrawer .navDrawerListItemIcon,
+.mainDrawer .navMenuOption i,
+.mainDrawer .navMenuOption .material-icons,
+.mainDrawer .navMenuOption svg {
+    color: #35cfff !important;
+    fill: #35cfff !important;
+    -webkit-text-fill-color: #35cfff !important;
+    transition: color .25s ease, filter .25s ease !important;
+}
+
+/* Hover — brighter blue glow */
+.mainDrawer .navMenuOption:hover .navDrawerListItemIcon,
+.mainDrawer .navMenuOption:hover i,
+.mainDrawer .navMenuOption:hover .material-icons,
+.mainDrawer .navMenuOption:hover svg {
+    color: #69e5ff !important;
+    fill: #69e5ff !important;
+    filter: drop-shadow(0 0 6px rgba(53,207,255,.75)) !important;
+}
+
+/* Selected item — Phoenix gold */
+.mainDrawer .navMenuOption-selected .navDrawerListItemIcon,
+.mainDrawer .navMenuOption-selected i,
+.mainDrawer .navMenuOption-selected .material-icons,
+.mainDrawer .navMenuOption-selected svg {
+    color: #ffd65a !important;
+    fill: #ffd65a !important;
+    -webkit-text-fill-color: #ffd65a !important;
+    filter: drop-shadow(0 0 5px rgba(255,214,90,.65)) !important;
+}
+/* 
+/* =====================================================
+   CYBER PHOENIX — GOLDEN ARTWORK HOVER RESTORATION
+   ===================================================== */
+
+/* Smooth artwork transition */
+.cardBox {
+    transition: box-shadow .3s ease, transform .3s ease !important;
+}
+
+/* Gold outline and glow */
+.card:hover .cardBox,
+.card:focus-visible .cardBox {
+    box-shadow:
+        0 0 0 2px #ffd65a,
+        0 0 12px rgba(255,214,90,.65),
+        0 0 25px rgba(255,190,50,.35) !important;
+}
+
+/* Gold lettering on hover */
+.card:hover .cardText-first,
+.card:focus-visible .cardText-first {
+    color: #ffe4a0 !important;
+    text-shadow:
+        0 0 5px #ffd65a,
+        0 0 12px rgba(255,190,50,.8) !important;
+}
+
+/* Gold shimmer */
+.card:hover .cardBox::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    border-radius: inherit;
+    background: linear-gradient(
+        115deg,
+        transparent 30%,
+        rgba(255,255,220,.20) 48%,
+        rgba(255,214,90,.35) 50%,
+        transparent 70%
+    );
+    background-size: 250% 100%;
+    animation: phoenixGoldShimmer 2.5s ease-in-out infinite;
+}
+
+@keyframes phoenixGoldShimmer {
+    from { background-position: 150% 0; }
+    to   { background-position: -150% 0; }
+}
+/* =====================================================
+   CYBER PHOENIX — MAIN DETAIL BUTTON GOLD GLOW
+   PLAY • TRAILER • SHUFFLE • FAVORITES • ETC.
+   ===================================================== */
+
+#itemDetailPage .mainDetailButtons .emby-button,
+#itemDetailPage .mainDetailButtons .detailButton {
+    border: 1px solid rgba(255,214,90,.55) !important;
+    color: #ffe4a0 !important;
+    text-shadow: 0 0 5px rgba(255,214,90,.45) !important;
+    box-shadow:
+        0 0 6px rgba(255,190,35,.20),
+        inset 0 0 5px rgba(255,214,90,.08) !important;
+    transition: all .3s ease !important;
+}
+
+/* Brighter gold glow on hover */
+#itemDetailPage .mainDetailButtons .emby-button:hover,
+#itemDetailPage .mainDetailButtons .detailButton:hover,
+#itemDetailPage .mainDetailButtons .emby-button:focus-visible {
+    color: #fff2bd !important;
+    border-color: #ffd65a !important;
+    text-shadow:
+        0 0 6px #ffd65a,
+        0 0 12px #ffb923 !important;
+    box-shadow:
+        0 0 8px rgba(255,214,90,.75),
+        0 0 20px rgba(255,190,35,.50),
+        inset 0 0 10px rgba(255,214,90,.15) !important;
+}
+
+
+/* CYBER PHOENIX — GOLD CAST ICON */
+
+.headerCastButton,
+.headerCastButton .md-icon {
+    color: #ffd65a !important;
+    text-shadow:
+        0 0 5px rgba(255, 214, 90, 0.8),
+        0 0 12px rgba(255, 180, 40, 0.5) !important;
+}
+
+
+/* CYBER PHOENIX — GOLD ICONS */
+
+.headerCastButton,
+.headerSettingsButton,
+.headerCastButton .md-icon,
+.headerSettingsButton .md-icon {
+    color: #ffd65a !important;
+    filter: drop-shadow(0 0 5px rgba(255,214,90,.8));
+    transition: color .3s ease, filter .3s ease;
+}
+
+/* ELECTRIC BLUE HOVER */
+
+.headerCastButton:hover,
+.headerSettingsButton:hover,
+.headerCastButton:hover .md-icon,
+.headerSettingsButton:hover .md-icon {
+    color: #00aaff !important;
+    filter: drop-shadow(0 0 7px #00aaff)
+            drop-shadow(0 0 14px #0077ff);
+}
+/* =====================================================
+   CYBER PHOENIX — REPLACE MAIN HEADER EMBY LOGO
+   ===================================================== */
+
+.headerLogo {
+    background-image: url("https://i.imgur.com/LOcyu0T.png") !important;
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+    background-size: contain !important;
+    width: 180px !important;
+    height: 55px !important;
+}
+
+/* Hide original Emby logo image */
+.headerLogo img {
+    display: none !important;
+}
+
+/* CYBER PHOENIX — MAIN EMBY LOGO REPLACEMENT */
+
+h2.pageTitleWithDefaultLogo {
+    background-image: url("https://i.imgur.com/LOcyu0T.png") !important;
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+    background-size: contain !important;
+    height: 2.25em !important;
+    width: 220px !important;
+    font-size: inherit !important;
+}
+/* =========================================================
+   CYBER PHOENIX — RESTORE MOVING GOLDEN EMBERS
+   Fix: Missing cpEmberRise / cpEmberFlicker animations
+   ========================================================= */
+
+@keyframes cpEmberRise {
+    0% {
+        transform: translateY(12px) scale(.96);
+    }
+
+    35% {
+        transform: translateY(3px) scale(1);
+    }
+
+    70% {
+        transform: translateY(-8px) scale(1.02);
+    }
+
+    100% {
+        transform: translateY(-18px) scale(1.04);
+    }
+}
+
+@keyframes cpEmberFlicker {
+    0% {
+        opacity: .35;
+    }
+
+    30% {
+        opacity: 1;
+    }
+
+    65% {
+        opacity: .65;
+    }
+
+    100% {
+        opacity: .95;
+    }
+/* ==========================================
+   CYBER PHOENIX 4.1
+   SLOW CINEMATIC BACKDROP REVEAL
+   ========================================== */
+
+.itemBackdrop {
+    opacity: 0;
+    filter: blur(30px) brightness(0.55);
+    transform: scale(1.04);
+
+    animation: phoenixBackdropReveal 4.5s ease-in-out forwards;
+    will-change: filter, opacity, transform;
+}
+
+@keyframes phoenixBackdropReveal {
+    0% {
+        opacity: 0;
+        filter: blur(30px) brightness(0.55);
+        transform: scale(1.04);
+    }
+
+    45% {
+        opacity: 0.65;
+        filter: blur(14px) brightness(0.75);
+    }
+
+    100% {
+        opacity: 1;
+        filter: blur(0px) brightness(1);
+        transform: scale(1);
+    }
+}
+/.sectionTitle {
+    position: relative;
+    padding-bottom: 14px;
+}
+
+.sectionTitle::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(
+        to right,
+        #ffd65a 0%,
+        #ffd65a 65%,
+        rgba(255, 214, 90, 0.5) 85%,
+        transparent 100%
+    );
+    box-shadow: none;
+}
+
+/* ============================================================
+   CYBER PHOENIX 4.1
+   NAVY & GOLD — CINEMATIC BACKDROP REVEAL
+   Slow blur-to-clear transition
+   ============================================================ */
+
+.detailPageWrapper .itemBackdrop {
+    animation: cpBackdropReveal 3.2s ease-out both !important;
+}
+
+@keyframes cpBackdropReveal {
+    0% {
+        filter: brightness(.42) saturate(.85) blur(14px);
+        opacity: 0;
+    }
+
+    100% {
+        filter: brightness(.42) saturate(.85) blur(0);
+        opacity: .34;
+    }
+}
+
+
+/* ============================================================
+   CYBER PHOENIX 4.1
+   FULL-WIDTH CLEAN GOLD SECTION UNDERLINE
+   Solid gold fading away to the right — no glow
+   ============================================================ */
+
+.sectionTitle,
+.sectionTitle-cards {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+}
+
+.sectionTitle::before,
+.sectionTitle-cards::before {
+    content: none !important;
+    display: none !important;
+}
+
+.sectionTitle::after,
+.sectionTitle-cards::after {
+    content: "" !important;
+    position: static !important;
+    display: block !important;
+
+    width: 100% !important;
+    height: 2px !important;
+
+    margin: 9px 0 0 0 !important;
+    padding: 0 !important;
+
+    background: linear-gradient(
+        90deg,
+        #ffd65a 0%,
+        #ffd65a 48%,
+        rgba(255,214,90,.65) 72%,
+        rgba(255,214,90,0) 100%
+    ) !important;
+
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    filter: none !important;
+    animation: none !important;
+    pointer-events: none !important;
+}
+
+/* ============================================================
+   CYBER PHOENIX 4.1
+   3D POSTER DEPTH & CINEMATIC SHADING
+   ============================================================ */
+
+.card {
+    perspective: 1200px !important;
+    transform-style: preserve-3d;
+}
+
+.cardBox {
+    transform-style: preserve-3d;
+    transition:
+        transform .55s cubic-bezier(.2,.8,.2,1),
+        filter .55s ease !important;
+}
+
+/* Poster resting appearance */
+.cardImageContainer {
+    transform: translateZ(0);
+    box-shadow:
+        0 3px 6px rgba(0,0,0,.35),
+        0 9px 18px rgba(0,0,0,.40),
+        0 16px 30px rgba(0,0,0,.28),
+        inset 0 0 0 1px rgba(255,214,90,.12) !important;
+
+    transition:
+        transform .55s ease,
+        box-shadow .55s ease,
+        border-color .55s ease !important;
+}
+
+/* 3D lift and depth */
+.card:hover .cardBox {
+    transform:
+        translateY(-10px)
+        translateZ(35px)
+        rotateX(3deg)
+        rotateY(-2deg)
+        scale(1.045) !important;
+
+    filter:
+        drop-shadow(0 12px 10px rgba(0,0,0,.55))
+        drop-shadow(0 25px 24px rgba(0,0,0,.50))
+        drop-shadow(0 0 9px rgba(201,159,69,.18)) !important;
+}
+
+/* Rich dimensional poster shading */
+.card:hover .cardImageContainer {
+    transform: translateZ(18px);
+
+    box-shadow:
+        0 2px 4px rgba(0,0,0,.55),
+        0 12px 20px rgba(0,0,0,.55),
+        0 25px 38px rgba(0,0,0,.55),
+        inset 0 0 25px rgba(0,0,0,.20),
+        0 0 0 1px rgba(255,214,90,.55) !important;
+
+    border-color: rgba(255,214,90,.75) !important;
+}
+
+/* Subtle dimensional lighting */
+.cardImageContainer::before {
+    transition: opacity .45s ease !important;
+}
+
+.card:hover .cardImageContainer::before {
+    opacity: 1;
+}
+
+/* Respect reduced-motion settings */
+@media (prefers-reduced-motion: reduce) {
+    .cardBox,
+    .cardImageContainer {
+        transition: none !important;
+    }
+}
+/* CYBER PHOENIX — SINGLE GOLD SWEEP */
+.cardImageContainer::after {
+    animation: cpGoldSweep 1.8s ease-in-out 1 !important;
+    animation-fill-mode: both !important;
+}
+
+@keyframes cpGoldSweep {
+    0% {
+        transform: translateX(-120%);
+        opacity: 0;
+    }
+    20% {
+        opacity: .75;
+    }
+    50% {
+        transform: translateX(120%);
+        opacity: .9;
+    }
+    80% {
+        opacity: .75;
+    }
+    100% {
+        transform: translateX(-120%);
+        opacity: 0;
+    }
+}
+
+
+
+/* --- 2A. GLOBAL BACKGROUNDS & CONTAINERS --- */
+
+/* 1. Theme Variables Enforcer: Overwrites Emby's internal logic to use our custom palette */
+html[class*="theme-"] {
+  color-scheme: dark !important; 
+  font-size: var(--base-font-size) !important; 
+  --theme-background:           var(--retro-navy) !important;
+  --background-color:           var(--retro-navy) !important;
+  --theme-text-color:           var(--text-muted) !important;
+  --theme-text-color-opaque:    var(--pure-white) !important;
+  --theme-secondary-text-color: var(--white-alpha-70) !important;
+  --line-background:            var(--gold-alpha-15) !important;
+}
+
+/* 2. Global Foundation: Sets the base app background (Gradient or Custom Image) */
+html[class*="theme-"], 
+body[class*="theme-"] {
+  background-image: var(--global-bg-image) !important;
+  background-color: var(--retro-navy) !important;
+  background-attachment: fixed !important;
+  background-repeat: no-repeat !important;
+  background-size: cover !important;
+  background-position: center center !important;
+}
+
+/* 2b. Global Background Kill-Switch: Hides the main theme background when Fanart or Video is active so they don't visually clash */
+html[class*="theme-"]:has(body .backgroundContainer.withBackdrop),
+html[class*="theme-"] body:has(.backgroundContainer.withBackdrop),
+html[class*="theme-"] body:has(.backgroundContainer.withBackdrop) .view,
+html[class*="theme-"] body:has(.backgroundContainer.withBackdrop) .page,
+html[class*="theme-"] body:has(.backgroundContainer.withBackdrop) .libraryPage,
+
+html[class*="theme-"]:has(body .videoBackdropContainer:not(.hide)),
+html[class*="theme-"] body:has(.videoBackdropContainer:not(.hide)),
+html[class*="theme-"] body:has(.videoBackdropContainer:not(.hide)) .view,
+html[class*="theme-"] body:has(.videoBackdropContainer:not(.hide)) .page,
+html[class*="theme-"] body:has(.videoBackdropContainer:not(.hide)) .libraryPage,
+
+html[class*="theme-"]:has(body .view-videoosd-videoosd:not(.hide)),
+html[class*="theme-"] body:has(.view-videoosd-videoosd:not(.hide)),
+html[class*="theme-"] body:has(.view-videoosd-videoosd:not(.hide)) .view,
+html[class*="theme-"] body:has(.view-videoosd-videoosd:not(.hide)) .page,
+html[class*="theme-"] body:has(.view-videoosd-videoosd:not(.hide)) .libraryPage {
+    background-image: none !important;
+}
+
+/* 3. Curtain Removal & Dynamic Backdrop: Manages overlays blocking the background */
+html[class*="theme-"] .backgroundContainer:not(.backgroundContainer-transparent) {
+  background-color: var(--navy-base-alpha-25) !important;
+  background-image: none !important;
+}
+
+html[class*="theme-"] body .backgroundContainer.withBackdrop,
+html[class*="theme-"] body .backgroundContainer.withBackdrop:not(.backgroundContainer-transparent) {
+  background-color: var(--backdrop-bg-color) !important;
+  background-image: var(--backdrop-gradient) !important;
+}
+
+/* 3b. Video Playback Fix: Prevents the dynamic backdrop from tinting active video playback */
+html[class*="theme-"] body:has(.view-videoosd-videoosd:not(.hide)) .backgroundContainer,
+html[class*="theme-"] body:has(.videoBackdropContainer:not(.hide)) .backgroundContainer {
+  background-color: transparent !important;
+  background-image: none !important;
+}
+
+/* 4. Core Container Darkness: Ensures settings dialogs and inputs utilize our navy variables */
+html[class*="theme-"] .formDialog, 
+html[class*="theme-"] .dialog,
+html[class*="theme-"] .cardContent, 
+html[class*="theme-"] .cardImageContainer,
+html[class*="theme-"] .emby-input, 
+html[class*="theme-"] .emby-select, 
+html[class*="theme-"] .emby-textarea {
+  background-color: var(--navy-light-alpha-80) !important;
+  color: var(--pure-white) !important;
+  -webkit-text-fill-color: var(--pure-white) !important;
+}
+
+/* 5. Icon & Indicator Reset: Prevents theme-wide text overrides from washing out active indicators */
+html[class*="theme-"] body .countIndicator {
+  -webkit-text-fill-color: var(--count-indicator-color) !important;
+}
+
+html[class*="theme-"] body .playedIndicator,
+html[class*="theme-"] body .playedIndicator .md-icon {
+  -webkit-text-fill-color: var(--played-indicator-color) !important;
+}
+
+/* Enforces black text/icons for primary play buttons globally (overrides OSD rules) */
+html[class*="theme-"] body .cardOverlayFab-primary,
+html[class*="theme-"] body .cardOverlayButtonIcon,
+html[class*="theme-"] body .cardOverlayFab-primary *,
+html[class*="theme-"] body .cardOverlayButtonIcon *,
+html[class*="theme-"] body .cardOverlayFab-primary.md-icon {
+  color:                   var(--pure-black) !important;
+  -webkit-text-fill-color: var(--pure-black) !important;
+}
+
+html[class*="theme-"] body .mediaInfoItem,
+html[class*="theme-"] body .mediaInfoItem * {
+  -webkit-text-fill-color: var(--media-badge-color) !important;
+}
+
+/* 6. Transparency Pass-through: Ensures backgrounds don't act as a curtain */
+body,
+.backdropContainer,
+.mainAnimatedPages,
+.view,
+.page,
+html[class*="theme-"] .view,
+html[class*="theme-"] .page,
+html[class*="theme-"] .libraryPage,
+html[class*="theme-"] .mainAnimatedPages {
+  background: transparent !important;
+}
+
+/* 7. Fanart Intensity: Dynamically controls backdrop brightness */
+.backdropImage {
+  display: block !important; 
+  position: fixed !important;
+  top: 0 !important;
+  bottom: auto !important;
+  right: 0 !important;
+  left: auto !important;
+  width: var(--backdrop-image-scale) !important; 
+  height: var(--backdrop-image-scale) !important; 
+  z-index: -1 !important;  
+  object-fit: cover !important;
+  object-position: top center !important;
+  backdrop-filter: blur(3px) !important; 
+  mask-image: var(--anim-backdrop-mask) !important;
+  -webkit-mask-image: var(--anim-backdrop-mask) !important;
+  mask-composite: intersect;
+  animation: var(--backdrop-anim-toggle) 8s ease-out forwards;
+  transform-origin: 60% 25%;
+}
+
+.backdropImage:not(.displayingBackdropImage) {
+  opacity: 0 !important;
+  visibility: hidden !important;
+  animation: none !important;
+}
+
+@keyframes imgZoomFadeIn {
+  0%   { transform: scale(1); filter: blur(8px); opacity: 0; }
+  100% { transform: scale(1.1); filter: blur(0px); opacity: 1; }
+}
+
+/* Slow Pan Left to Right */
+@keyframes imgPanRight {
+  0%   { transform: scale(1.15) translateX(-2%); filter: blur(8px); opacity: 0; }
+  100% { transform: scale(1.15) translateX(2%); filter: blur(0px); opacity: 1; }
+}
+
+/* Cinematic Drift (Slow zoom while panning up and left) */
+@keyframes imgCinematicDrift {
+  0%   { transform: scale(1.05) translate(1%, 1%); filter: blur(10px); opacity: 0; }
+  100% { transform: scale(1.15) translate(-1%, -1%); filter: blur(0px); opacity: 1; }
+}
+
+/* Clean Fade (No movement, just a smooth fade from blurry to clear) */
+@keyframes imgFadeOnly {
+  0%   { filter: blur(10px); opacity: 0; }
+  100% { filter: blur(0px); opacity: 1; }
+}
+
+/* ==========================================
+   CYBER PHOENIX — GOLD SECTION SWEEP
+   Clean stationary gold line with moving light
+   ========================================== */
+
+.sectionTitle,
+.sectionTitle-cards {
+    position: relative;
+    border-bottom: 1px solid rgba(201, 159, 69, 0.45) !important;
+    overflow: hidden;
+}
+
+/* Moving gold highlight */
+.sectionTitle::before,
+.sectionTitle-cards::before {
+    content: "";
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    width: 22%;
+    height: 1px;
+    background: #ffd65a;
+    box-shadow: 0 0 3px rgba(255, 214, 90, 0.45);
+    animation: goldSectionSweep 6s linear infinite;
+    pointer-events: none;
+}
+
+@keyframes goldSectionSweep {
+    0% {
+        transform: translateX(-110%);
+        opacity: 0;
+    }
+    12% {
+        opacity: 1;
+    }
+    85% {
+        opacity: 1;
+    }
+    100% {
+        transform: translateX(455%);
+        opacity: 0;
+    }
+}

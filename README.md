@@ -26,7 +26,7 @@ Cyber Phoenix combines deep black backgrounds, rich gold accents, cinematic ligh
 
 ## 🖥️ Theme Preview
 
-Screenshots coming soon!
+
 
 ---
 

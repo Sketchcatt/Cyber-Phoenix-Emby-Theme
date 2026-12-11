@@ -31,6 +31,8 @@ https://github.com/Sketchcatt/Cyber-Phoenix-Emby-Theme/blob/main/Screenshot%2020
 https://github.com/Sketchcatt/Cyber-Phoenix-Emby-Theme/blob/main/Screenshot%202026-12-10%20094258.png
 
 https://github.com/Sketchcatt/Cyber-Phoenix-Emby-Theme/blob/main/Screenshot%20jj2026-12-10%20094340.png
+
+
 ---
 
 ## 📦 Installation

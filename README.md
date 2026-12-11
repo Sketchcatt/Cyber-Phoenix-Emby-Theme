@@ -27,7 +27,7 @@ Cyber Phoenix combines deep black backgrounds, rich gold accents, cinematic ligh
 ## 🖥️ Theme Preview
 
 https://github.com/Sketchcatt/Cyber-Phoenix-Emby-Theme/blob/main/Screenshot%202026-10-29%2011575a9.png
-
+https://github.com/Sketchcatt/Cyber-Phoenix-Emby-Theme/blob/main/Screenshot%202026-12-10%20094258.png
 ---
 
 ## 📦 Installation

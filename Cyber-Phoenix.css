@@ -1149,31 +1149,31 @@ h1.pageTitle::before {
    PLAY • TRAILER • SHUFFLE • FAVORITES • ETC.
    ===================================================== */
 
-#itemDetailPage .mainDetailButtons .emby-button,
-#itemDetailPage .mainDetailButtons .detailButton {
-    border: 1px solid rgba(255,214,90,.55) !important;
-    color: #ffe4a0 !important;
-    text-shadow: 0 0 5px rgba(255,214,90,.45) !important;
+
+/* CYBER PHOENIX — TRUE EMBy DETAIL BUTTON BLUE HOVER */
+
+#itemDetailPage button.detailButton:hover,
+#itemDetailPage button.detailButton:focus-visible {
+    background: #006dcc !important;
+    background-color: #006dcc !important;
+    background-image: none !important;
+    color: #ffffff !important;
+    border: 1px solid #35cfff !important;
+
     box-shadow:
-        0 0 6px rgba(255,190,35,.20),
-        inset 0 0 5px rgba(255,214,90,.08) !important;
-    transition: all .3s ease !important;
+        0 0 10px #008cff,
+        0 0 22px rgba(0,140,255,.85),
+        inset 0 0 12px rgba(53,207,255,.25) !important;
+
+    text-shadow: 0 0 8px #35cfff !important;
+    transition: all .25s ease !important;
 }
 
-/* Brighter gold glow on hover */
-#itemDetailPage .mainDetailButtons .emby-button:hover,
-#itemDetailPage .mainDetailButtons .detailButton:hover,
-#itemDetailPage .mainDetailButtons .emby-button:focus-visible {
-    color: #fff2bd !important;
-    border-color: #ffd65a !important;
-    text-shadow:
-        0 0 6px #ffd65a,
-        0 0 12px #ffb923 !important;
-    box-shadow:
-        0 0 8px rgba(255,214,90,.75),
-        0 0 20px rgba(255,190,35,.50),
-        inset 0 0 10px rgba(255,214,90,.15) !important;
+#itemDetailPage button.detailButton:hover .button-icon,
+#itemDetailPage button.detailButton:hover span {
+    color: #ffffff !important;
 }
+
 
 
 /* CYBER PHOENIX — GOLD CAST ICON */
@@ -1276,442 +1276,950 @@ h2.pageTitleWithDefaultLogo {
     100% {
         opacity: .95;
     }
+}
+
+/* CYBER PHOENIX — ELECTRIC BLUE ACTION HOVER */
+
+@media (pointer: fine) {
+    #itemDetailPage .raised:hover,
+    #itemDetailPage .fab:hover,
+    #itemDetailPage button.detailButton:hover {
+        background: #006dcc !important;
+        background-color: #006dcc !important;
+        background-image: none !important;
+        color: #ffffff !important;
+        border-color: #35cfff !important;
+        box-shadow:
+            0 0 12px #008cff,
+            0 0 25px rgba(0,140,255,.85) !important;
+    }
+
+    #itemDetailPage button.detailButton:hover * {
+        color: #ffffff !important;
+    }
+}--button-background-hue: 210 !important;
+--button-background-saturation: 100% !important;
+--button-background-lightness: 45% !important;
+--button-background-alpha: 1 !important;
+
+/* ============================================================
+   CYBER PHOENIX 4.2 — CINEMATIC PLAY BUTTONS
+   Homepage Posters + Movie Detail Pages
+   ============================================================ */
+
+/* HOMEPAGE — Metallic Gold Play Button */
+html[class*="theme-"] body .cardOverlayFab-primary {
+    background: linear-gradient(
+        145deg,
+        #fff0b5 0%,
+        #ffd65a 35%,
+        #c99f45 70%,
+        #8a641f 100%
+    ) !important;
+
+    border: 1px solid #ffe4a0 !important;
+
+    box-shadow:
+        0 0 8px rgba(255,214,90,.55),
+        0 0 20px rgba(255,190,35,.30),
+        inset 0 1px 3px rgba(255,255,255,.45) !important;
+
+    transition: all .3s ease !important;
+}
+
+/* Gold play triangle */
+html[class*="theme-"] body .cardOverlayFab-primary .md-icon,
+html[class*="theme-"] body .cardOverlayFab-primary svg,
+html[class*="theme-"] body .cardOverlayFab-primary i {
+    color: #171004 !important;
+    fill: #171004 !important;
+    -webkit-text-fill-color: #171004 !important;
+}
+
+/* Homepage — Gold illumination on hover */
+html[class*="theme-"] body .cardOverlayFab-primary:hover {
+    background: linear-gradient(
+        145deg,
+        #fff8d8,
+        #ffe4a0,
+        #ffd65a
+    ) !important;
+
+    box-shadow:
+        0 0 12px rgba(255,228,160,.85),
+        0 0 28px rgba(255,190,35,.65),
+        0 0 45px rgba(255,190,35,.25) !important;
+
+    transform: scale(1.10);
+}
+
+/* MOVIE DETAILS — Premium Gold Play Button */
+#itemDetailPage .mainDetailButtons .emby-button,
+#itemDetailPage .mainDetailButtons .detailButton {
+    background: linear-gradient(
+        135deg,
+        rgba(255,214,90,.20),
+        rgba(120,78,18,.30),
+        rgba(255,214,90,.12)
+    ) !important;
+
+    border: 1px solid rgba(255,214,90,.75) !important;
+
+    box-shadow:
+        0 0 8px rgba(255,190,35,.25),
+        inset 0 0 12px rgba(255,214,90,.10) !important;
+
+    transition: all .3s ease !important;
+}
+
+/* Detail buttons — Cinematic hover */
+#itemDetailPage .mainDetailButtons .emby-button:hover,
+#itemDetailPage .mainDetailButtons .detailButton:hover {
+    background: linear-gradient(
+        135deg,
+        #ffe4a0,
+        #c99f45,
+        #ffd65a
+    ) !important;
+
+    color: #171004 !important;
+
+    box-shadow:
+        0 0 12px rgba(255,214,90,.75),
+        0 0 28px rgba(255,190,35,.45) !important;
+
+    transform: translateY(-2px);
+}
+
+/* CYBER PHOENIX — PLAY BUTTON ICON FIX */
+
+.cardOverlayFab-primary {
+    background: linear-gradient(
+        145deg,
+        #d9b84f,
+        #a98232
+    ) !important;
+
+    border: 1px solid #e6c66a !important;
+}
+
+/* Restore clearly visible black Play triangle */
+.cardOverlayFab-primary .md-icon,
+.cardOverlayFab-primary svg,
+.cardOverlayFab-primary i {
+    color: #080808 !important;
+    fill: #080808 !important;
+    stroke: #080808 !important;
+    opacity: 1 !important;
+}
+
+/* Details page Play icon */
+#itemDetailPage .mainDetailButtons .md-icon,
+#itemDetailPage .mainDetailButtons svg {
+    color: #080808 !important;
+    fill: #080808 !important;
+}
+
+/* CYBER PHOENIX — FORCE BLACK PLAY TRIANGLE */
+
+.cardOverlayFab-primary {
+    background: #c99f45 !important;
+    color: #080808 !important;
+}
+
+.cardOverlayFab-primary .material-icons,
+.cardOverlayFab-primary .md-icon,
+.cardOverlayFab-primary span {
+    color: #0248c9 !important;
+    fill: #080808 !important;
+    -webkit-text-fill-color: #080808 !important;
+}
+
+/* =====================================================
+   CYBER PHOENIX — PHOENIX GLASS BUTTONS
+   Movie Details | Emby 4.10.2
+   ===================================================== */
+
+#itemDetailPage .mainDetailButtons .emby-button,
+#itemDetailPage .mainDetailButtons .detailButton {
+
+    background: linear-gradient(
+        145deg,
+        rgba(38, 48, 62, .78),
+        rgba(10, 15, 24, .88)
+    ) !important;
+
+    border: 1px solid rgba(170, 195, 220, .38) !important;
+
+    border-radius: 9px !important;
+
+    color: #edf3fa !important;
+
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    box-shadow:
+        inset 0 1px 1px rgba(255,255,255,.12),
+        0 4px 12px rgba(0,0,0,.35) !important;
+
+    transition: all .3s ease !important;
+}
+
+/* Silver-white icons */
+#itemDetailPage .mainDetailButtons .md-icon,
+#itemDetailPage .mainDetailButtons svg {
+    color: #e5edf7 !important;
+    fill: #e5edf7 !important;
+}
+
+/* Glass illumination on hover */
+#itemDetailPage .mainDetailButtons .emby-button:hover,
+#itemDetailPage .mainDetailButtons .detailButton:hover {
+
+    background: linear-gradient(
+        145deg,
+        rgba(65, 105, 145, .72),
+        rgba(18, 34, 53, .94)
+    ) !important;
+
+    border-color: rgba(150, 205, 255, .85) !important;
+
+    box-shadow:
+        0 0 10px rgba(75, 160, 255, .35),
+        0 0 24px rgba(55, 130, 220, .20),
+        inset 0 0 12px rgba(180, 220, 255, .12) !important;
+
+    transform: translateY(-2px);
+}
+
+/* CYBER PHOENIX — PHOENIX GLASS */
+
+#itemDetailPage .mainDetailButtons button,
+#itemDetailPage .mainDetailButtons .emby-button,
+#itemDetailPage .detailButton {
+    background: rgba(18, 27, 40, 0.72) !important;
+    border: 1px solid rgba(160, 190, 220, 0.45) !important;
+    border-radius: 9px !important;
+    color: #edf3fa !important;
+
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    box-shadow:
+        inset 0 1px 2px rgba(255,255,255,.12),
+        0 4px 14px rgba(0,0,0,.4) !important;
+
+    transition: all .3s ease !important;
+}
+
+/* Play text */
+#itemDetailPage .playButtonText {
+    color: #edf3fa !important;
+}
+
+/* Hover */
+#itemDetailPage .mainDetailButtons button:hover,
+#itemDetailPage .mainDetailButtons .emby-button:hover,
+#itemDetailPage .detailButton:hover {
+    background: rgba(45, 85, 125, .85) !important;
+    border-color: #9bcfff !important;
+    box-shadow:
+        0 0 12px rgba(75,160,255,.4),
+        0 0 25px rgba(75,160,255,.2) !important;
+}
+
 /* ==========================================
-   CYBER PHOENIX 4.1
-   SLOW CINEMATIC BACKDROP REVEAL
+   CYBER PHOENIX — PHOENIX GLASS CONTROLS
    ========================================== */
 
-.itemBackdrop {
-    opacity: 0;
-    filter: blur(30px) brightness(0.55);
-    transform: scale(1.04);
+#itemDetailPage .detailButton {
+    background: rgba(16, 27, 42, 0.82) !important;
+    border: 1px solid rgba(160, 195, 225, 0.55) !important;
+    border-radius: 10px !important;
 
-    animation: phoenixBackdropReveal 4.5s ease-in-out forwards;
-    will-change: filter, opacity, transform;
+    color: #f0f5fa !important;
+
+    backdrop-filter: blur(14px) !important;
+    -webkit-backdrop-filter: blur(14px) !important;
+
+    box-shadow:
+        inset 0 1px 2px rgba(255,255,255,.14),
+        0 4px 15px rgba(0,0,0,.4) !important;
+
+    transition: background .3s ease,
+                border-color .3s ease,
+                box-shadow .3s ease !important;
 }
 
-@keyframes phoenixBackdropReveal {
-    0% {
-        opacity: 0;
-        filter: blur(30px) brightness(0.55);
-        transform: scale(1.04);
-    }
-
-    45% {
-        opacity: 0.65;
-        filter: blur(14px) brightness(0.75);
-    }
-
-    100% {
-        opacity: 1;
-        filter: blur(0px) brightness(1);
-        transform: scale(1);
-    }
+/* Button text */
+#itemDetailPage .detailButton span {
+    color: #f0f5fa !important;
 }
-/.sectionTitle {
+
+/* Button icons */
+#itemDetailPage .detailButton .md-icon {
+    color: #dcecff !important;
+}
+
+/* Hover illumination */
+#itemDetailPage .detailButton:hover {
+    background: rgba(42, 76, 110, 0.94) !important;
+    border-color: #a8d8ff !important;
+
+    box-shadow:
+        0 0 12px rgba(80,160,255,.45),
+        0 0 25px rgba(80,160,255,.2) !important;
+}
+
+/* CYBER PHOENIX — PHOENIX GLASS */
+
+.detailButton {
+    background: linear-gradient(
+        145deg,
+        rgba(48, 60, 76, .88),
+        rgba(13, 22, 35, .94)
+    ) !important;
+
+    border: 1px solid rgba(160, 195, 225, .55) !important;
+    border-radius: 9px !important;
+
+    color: #edf3fa !important;
+
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    box-shadow:
+        inset 0 1px 2px rgba(255,255,255,.12),
+        0 4px 14px rgba(0,0,0,.4) !important;
+
+    transition: all .3s ease !important;
+}
+
+.detailButton span,
+.detailButton .md-icon {
+    color: #edf3fa !important;
+}
+
+/* GLASS HOVER */
+.detailButton:hover {
+    background: linear-gradient(
+        145deg,
+        rgba(70, 105, 140, .95),
+        rgba(22, 42, 65, .96)
+    ) !important;
+
+    border-color: #a8d8ff !important;
+
+    box-shadow:
+        0 0 12px rgba(80,160,255,.4),
+        0 0 25px rgba(80,160,255,.2) !important;
+}
+
+/* PHOENIX GLASS — INTENSE HOVER GLOW */
+
+.detailButton:hover {
+    background: linear-gradient(
+        145deg,
+        rgba(75, 125, 175, .98),
+        rgba(20, 45, 75, .98)
+    ) !important;
+
+    border: 1px solid #b9e2ff !important;
+
+    box-shadow:
+        0 0 8px rgba(120, 195, 255, .95),
+        0 0 20px rgba(70, 160, 255, .85),
+        0 0 40px rgba(40, 130, 255, .65),
+        0 0 65px rgba(40, 110, 255, .35),
+        inset 0 0 16px rgba(180, 220, 255, .35) !important;
+
+    color: #ffffff !important;
+
+    transform: translateY(-2px) scale(1.025);
+}
+
+.detailButton:hover .md-icon,
+.detailButton:hover span {
+    color: #ffffff !important;
+
+    text-shadow:
+        0 0 8px rgba(180, 225, 255, .9),
+        0 0 16px rgba(100, 180, 255, .7) !important;
+}
+
+/* ==========================================
+   CYBER PHOENIX — FAVORITE HEART
+   ========================================== */
+
+/* Not favorited — clean white */
+button.btnUserRating[data-isfavorite="false"] .fab-icon {
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+    transition: all .3s ease !important;
+}
+
+/* Favorited — crimson red */
+button.btnUserRating[data-isfavorite="true"] .fab-icon {
+    color: #ff1744 !important;
+    -webkit-text-fill-color: #ff1744 !important;
+
+    text-shadow:
+        0 0 6px rgba(255, 23, 68, .9),
+        0 0 14px rgba(255, 23, 68, .7),
+        0 0 25px rgba(255, 23, 68, .4) !important;
+
+    transition: all .3s ease !important;
+}
+
+/* Red glow on hover when favorited */
+button.btnUserRating[data-isfavorite="true"]:hover .fab-icon {
+    color: #ff4569 !important;
+
+    text-shadow:
+        0 0 10px #ff1744,
+        0 0 22px #ff1744,
+        0 0 38px rgba(255, 23, 68, .8) !important;
+}
+
+/* ==========================================
+   CYBER PHOENIX — PLAYED STATUS
+   ========================================== */
+
+/* UNPLAYED — White checkmark */
+button.btnPlaystate[data-played="false"] .fab-icon {
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+    transition: all .3s ease !important;
+}
+
+/* PLAYED — Emerald green checkmark */
+button.btnPlaystate[data-played="true"] .fab-icon {
+    color: #39e875 !important;
+    -webkit-text-fill-color: #39e875 !important;
+
+    text-shadow:
+        0 0 6px rgba(57,232,117,.9),
+        0 0 14px rgba(57,232,117,.7),
+        0 0 25px rgba(57,232,117,.4) !important;
+
+    transition: all .3s ease !important;
+}
+
+/* Played — Green hover glow */
+button.btnPlaystate[data-played="true"]:hover .fab-icon {
+    color: #7dffac !important;
+
+    text-shadow:
+        0 0 10px #39e875,
+        0 0 22px #39e875,
+        0 0 38px rgba(57,232,117,.8) !important;
+}
+
+/
+/* CYBER PHOENIX — FULL-WIDTH GOLD SWEEP */
+
+.pageTitle,
+.sectionTitle,
+.sectionTitle-cards {
     position: relative;
-    padding-bottom: 14px;
 }
 
-.sectionTitle::after {
+.pageTitle::after,
+.sectionTitle::after,
+.sectionTitle-cards::after {
     content: "";
     position: absolute;
     left: 0;
-    bottom: 0;
-    width: 100%;
+    bottom: -8px;
+    width: 100vw;
     height: 2px;
-    background: linear-gradient(
-        to right,
-        #ffd65a 0%,
-        #ffd65a 65%,
-        rgba(255, 214, 90, 0.5) 85%,
-        transparent 100%
-    );
-    box-shadow: none;
-}
-
-/* ============================================================
-   CYBER PHOENIX 4.1
-   NAVY & GOLD — CINEMATIC BACKDROP REVEAL
-   Slow blur-to-clear transition
-   ============================================================ */
-
-.detailPageWrapper .itemBackdrop {
-    animation: cpBackdropReveal 3.2s ease-out both !important;
-}
-
-@keyframes cpBackdropReveal {
-    0% {
-        filter: brightness(.42) saturate(.85) blur(14px);
-        opacity: 0;
-    }
-
-    100% {
-        filter: brightness(.42) saturate(.85) blur(0);
-        opacity: .34;
-    }
-}
-
-
-/* ============================================================
-   CYBER PHOENIX 4.1
-   FULL-WIDTH CLEAN GOLD SECTION UNDERLINE
-   Solid gold fading away to the right — no glow
-   ============================================================ */
-
-.sectionTitle,
-.sectionTitle-cards {
-    display: block !important;
-    width: 100% !important;
-    box-sizing: border-box !important;
-}
-
-.sectionTitle::before,
-.sectionTitle-cards::before {
-    content: none !important;
-    display: none !important;
-}
-
-.sectionTitle::after,
-.sectionTitle-cards::after {
-    content: "" !important;
-    position: static !important;
-    display: block !important;
-
-    width: 100% !important;
-    height: 2px !important;
-
-    margin: 9px 0 0 0 !important;
-    padding: 0 !important;
+    pointer-events: none;
 
     background: linear-gradient(
         90deg,
-        #ffd65a 0%,
-        #ffd65a 48%,
-        rgba(255,214,90,.65) 72%,
-        rgba(255,214,90,0) 100%
-    ) !important;
+        transparent,
+        #c99f45 25%,
+        #fff0ad 50%,
+        #ffd65a 55%,
+        #c99f45 75%,
+        transparent
+    );
 
-    border: none !important;
-    border-radius: 0 !important;
-    box-shadow: none !important;
-    filter: none !important;
-    animation: none !important;
-    pointer-events: none !important;
+    background-size: 200% 100%;
+    background-position: 100% 0;
+    opacity: 0;
+    box-shadow: 0 0 6px rgba(255,214,90,0.45);
+
+    animation: phoenixGoldSweep 20s ease-in-out infinite;
 }
 
-/* ============================================================
-   CYBER PHOENIX 4.1
-   3D POSTER DEPTH & CINEMATIC SHADING
-   ============================================================ */
-
-.card {
-    perspective: 1200px !important;
-    transform-style: preserve-3d;
-}
-
-.cardBox {
-    transform-style: preserve-3d;
-    transition:
-        transform .55s cubic-bezier(.2,.8,.2,1),
-        filter .55s ease !important;
-}
-
-/* Poster resting appearance */
-.cardImageContainer {
-    transform: translateZ(0);
-    box-shadow:
-        0 3px 6px rgba(0,0,0,.35),
-        0 9px 18px rgba(0,0,0,.40),
-        0 16px 30px rgba(0,0,0,.28),
-        inset 0 0 0 1px rgba(255,214,90,.12) !important;
-
-    transition:
-        transform .55s ease,
-        box-shadow .55s ease,
-        border-color .55s ease !important;
-}
-
-/* 3D lift and depth */
-.card:hover .cardBox {
-    transform:
-        translateY(-10px)
-        translateZ(35px)
-        rotateX(3deg)
-        rotateY(-2deg)
-        scale(1.045) !important;
-
-    filter:
-        drop-shadow(0 12px 10px rgba(0,0,0,.55))
-        drop-shadow(0 25px 24px rgba(0,0,0,.50))
-        drop-shadow(0 0 9px rgba(201,159,69,.18)) !important;
-}
-
-/* Rich dimensional poster shading */
-.card:hover .cardImageContainer {
-    transform: translateZ(18px);
-
-    box-shadow:
-        0 2px 4px rgba(0,0,0,.55),
-        0 12px 20px rgba(0,0,0,.55),
-        0 25px 38px rgba(0,0,0,.55),
-        inset 0 0 25px rgba(0,0,0,.20),
-        0 0 0 1px rgba(255,214,90,.55) !important;
-
-    border-color: rgba(255,214,90,.75) !important;
-}
-
-/* Subtle dimensional lighting */
-.cardImageContainer::before {
-    transition: opacity .45s ease !important;
-}
-
-.card:hover .cardImageContainer::before {
-    opacity: 1;
-}
-
-/* Respect reduced-motion settings */
-@media (prefers-reduced-motion: reduce) {
-    .cardBox,
-    .cardImageContainer {
-        transition: none !important;
-    }
-}
-/* CYBER PHOENIX — SINGLE GOLD SWEEP */
-.cardImageContainer::after {
-    animation: cpGoldSweep 1.8s ease-in-out 1 !important;
-    animation-fill-mode: both !important;
-}
-
-@keyframes cpGoldSweep {
+@keyframes phoenixGoldSweep {
     0% {
-        transform: translateX(-120%);
+        background-position: 100% 0;
         opacity: 0;
     }
-    20% {
-        opacity: .75;
+    15% {
+        opacity: 1;
     }
-    50% {
-        transform: translateX(120%);
-        opacity: .9;
+    70% {
+        background-position: 0% 0;
+        opacity: 0.9;
     }
-    80% {
-        opacity: .75;
-    }
-    100% {
-        transform: translateX(-120%);
+    90%, 100% {
         opacity: 0;
     }
 }
+/* REMOVE TITLE BOX OUTLINE AND INNER SHADING */
 
-
-
-/* --- 2A. GLOBAL BACKGROUNDS & CONTAINERS --- */
-
-/* 1. Theme Variables Enforcer: Overwrites Emby's internal logic to use our custom palette */
-html[class*="theme-"] {
-  color-scheme: dark !important; 
-  font-size: var(--base-font-size) !important; 
-  --theme-background:           var(--retro-navy) !important;
-  --background-color:           var(--retro-navy) !important;
-  --theme-text-color:           var(--text-muted) !important;
-  --theme-text-color-opaque:    var(--pure-white) !important;
-  --theme-secondary-text-color: var(--white-alpha-70) !important;
-  --line-background:            var(--gold-alpha-15) !important;
+.pageTitle,
+.sectionTitle,
+.sectionTitle-cards {
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+    background-color: transparent !important;
 }
 
-/* 2. Global Foundation: Sets the base app background (Gradient or Custom Image) */
-html[class*="theme-"], 
-body[class*="theme-"] {
-  background-image: var(--global-bg-image) !important;
-  background-color: var(--retro-navy) !important;
-  background-attachment: fixed !important;
-  background-repeat: no-repeat !important;
-  background-size: cover !important;
-  background-position: center center !important;
+/* CYBER PHOENIX — REMOVE CLICKABLE TITLE HOVER BOX */
+
+.sectionTitle a,
+.sectionTitle-cards a,
+.pageTitle a,
+.sectionTitle:hover,
+.sectionTitle-cards:hover,
+.sectionTitle a:hover,
+.sectionTitle-cards a:hover {
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+    background: transparent !important;
 }
 
-/* 2b. Global Background Kill-Switch: Hides the main theme background when Fanart or Video is active so they don't visually clash */
-html[class*="theme-"]:has(body .backgroundContainer.withBackdrop),
-html[class*="theme-"] body:has(.backgroundContainer.withBackdrop),
-html[class*="theme-"] body:has(.backgroundContainer.withBackdrop) .view,
-html[class*="theme-"] body:has(.backgroundContainer.withBackdrop) .page,
-html[class*="theme-"] body:has(.backgroundContainer.withBackdrop) .libraryPage,
-
-html[class*="theme-"]:has(body .videoBackdropContainer:not(.hide)),
-html[class*="theme-"] body:has(.videoBackdropContainer:not(.hide)),
-html[class*="theme-"] body:has(.videoBackdropContainer:not(.hide)) .view,
-html[class*="theme-"] body:has(.videoBackdropContainer:not(.hide)) .page,
-html[class*="theme-"] body:has(.videoBackdropContainer:not(.hide)) .libraryPage,
-
-html[class*="theme-"]:has(body .view-videoosd-videoosd:not(.hide)),
-html[class*="theme-"] body:has(.view-videoosd-videoosd:not(.hide)),
-html[class*="theme-"] body:has(.view-videoosd-videoosd:not(.hide)) .view,
-html[class*="theme-"] body:has(.view-videoosd-videoosd:not(.hide)) .page,
-html[class*="theme-"] body:has(.view-videoosd-videoosd:not(.hide)) .libraryPage {
-    background-image: none !important;
+/* Remove focus ring from clickable title links */
+.sectionTitle a:focus,
+.sectionTitle-cards a:focus,
+.sectionTitle a:focus-visible,
+.sectionTitle-cards a:focus-visible {
+    outline: none !important;
+    box-shadow: none !important;
 }
 
-/* 3. Curtain Removal & Dynamic Backdrop: Manages overlays blocking the background */
-html[class*="theme-"] .backgroundContainer:not(.backgroundContainer-transparent) {
-  background-color: var(--navy-base-alpha-25) !important;
-  background-image: none !important;
+/* CYBER PHOENIX — CLEAN CLICKABLE SECTION TITLES */
+
+a.sectionTitleTextButton,
+a.sectionTitleTextButton:hover,
+a.sectionTitleTextButton:focus,
+a.sectionTitleTextButton:focus-visible,
+a.sectionTitleTextButton:active {
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+    background: transparent !important;
 }
 
-html[class*="theme-"] body .backgroundContainer.withBackdrop,
-html[class*="theme-"] body .backgroundContainer.withBackdrop:not(.backgroundContainer-transparent) {
-  background-color: var(--backdrop-bg-color) !important;
-  background-image: var(--backdrop-gradient) !important;
+/* Remove inner title shading */
+a.sectionTitleTextButton .sectionTitle {
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+    background: transparent !important;
 }
 
-/* 3b. Video Playback Fix: Prevents the dynamic backdrop from tinting active video playback */
-html[class*="theme-"] body:has(.view-videoosd-videoosd:not(.hide)) .backgroundContainer,
-html[class*="theme-"] body:has(.videoBackdropContainer:not(.hide)) .backgroundContainer {
-  background-color: transparent !important;
-  background-image: none !important;
-}
+/* CYBER PHOENIX — CLEAN MOVIE DESCRIPTION */
 
-/* 4. Core Container Darkness: Ensures settings dialogs and inputs utilize our navy variables */
-html[class*="theme-"] .formDialog, 
-html[class*="theme-"] .dialog,
-html[class*="theme-"] .cardContent, 
-html[class*="theme-"] .cardImageContainer,
-html[class*="theme-"] .emby-input, 
-html[class*="theme-"] .emby-select, 
-html[class*="theme-"] .emby-textarea {
-  background-color: var(--navy-light-alpha-80) !important;
-  color: var(--pure-white) !important;
-  -webkit-text-fill-color: var(--pure-white) !important;
-}
-
-/* 5. Icon & Indicator Reset: Prevents theme-wide text overrides from washing out active indicators */
-html[class*="theme-"] body .countIndicator {
-  -webkit-text-fill-color: var(--count-indicator-color) !important;
-}
-
-html[class*="theme-"] body .playedIndicator,
-html[class*="theme-"] body .playedIndicator .md-icon {
-  -webkit-text-fill-color: var(--played-indicator-color) !important;
-}
-
-/* Enforces black text/icons for primary play buttons globally (overrides OSD rules) */
-html[class*="theme-"] body .cardOverlayFab-primary,
-html[class*="theme-"] body .cardOverlayButtonIcon,
-html[class*="theme-"] body .cardOverlayFab-primary *,
-html[class*="theme-"] body .cardOverlayButtonIcon *,
-html[class*="theme-"] body .cardOverlayFab-primary.md-icon {
-  color:                   var(--pure-black) !important;
-  -webkit-text-fill-color: var(--pure-black) !important;
-}
-
-html[class*="theme-"] body .mediaInfoItem,
-html[class*="theme-"] body .mediaInfoItem * {
-  -webkit-text-fill-color: var(--media-badge-color) !important;
-}
-
-/* 6. Transparency Pass-through: Ensures backgrounds don't act as a curtain */
-body,
-.backdropContainer,
-.mainAnimatedPages,
-.view,
-.page,
-html[class*="theme-"] .view,
-html[class*="theme-"] .page,
-html[class*="theme-"] .libraryPage,
-html[class*="theme-"] .mainAnimatedPages {
-  background: transparent !important;
-}
-
-/* 7. Fanart Intensity: Dynamically controls backdrop brightness */
-.backdropImage {
-  display: block !important; 
-  position: fixed !important;
-  top: 0 !important;
-  bottom: auto !important;
-  right: 0 !important;
-  left: auto !important;
-  width: var(--backdrop-image-scale) !important; 
-  height: var(--backdrop-image-scale) !important; 
-  z-index: -1 !important;  
-  object-fit: cover !important;
-  object-position: top center !important;
-  backdrop-filter: blur(3px) !important; 
-  mask-image: var(--anim-backdrop-mask) !important;
-  -webkit-mask-image: var(--anim-backdrop-mask) !important;
-  mask-composite: intersect;
-  animation: var(--backdrop-anim-toggle) 8s ease-out forwards;
-  transform-origin: 60% 25%;
-}
-
-.backdropImage:not(.displayingBackdropImage) {
-  opacity: 0 !important;
-  visibility: hidden !important;
-  animation: none !important;
-}
-
-@keyframes imgZoomFadeIn {
-  0%   { transform: scale(1); filter: blur(8px); opacity: 0; }
-  100% { transform: scale(1.1); filter: blur(0px); opacity: 1; }
-}
-
-/* Slow Pan Left to Right */
-@keyframes imgPanRight {
-  0%   { transform: scale(1.15) translateX(-2%); filter: blur(8px); opacity: 0; }
-  100% { transform: scale(1.15) translateX(2%); filter: blur(0px); opacity: 1; }
-}
-
-/* Cinematic Drift (Slow zoom while panning up and left) */
-@keyframes imgCinematicDrift {
-  0%   { transform: scale(1.05) translate(1%, 1%); filter: blur(10px); opacity: 0; }
-  100% { transform: scale(1.15) translate(-1%, -1%); filter: blur(0px); opacity: 1; }
-}
-
-/* Clean Fade (No movement, just a smooth fade from blurry to clear) */
-@keyframes imgFadeOnly {
-  0%   { filter: blur(10px); opacity: 0; }
-  100% { filter: blur(0px); opacity: 1; }
+.overview-container,
+.overview-container .btnOverviewText,
+.overview-container .btnOverviewText:hover,
+.overview-container .btnOverviewText:focus,
+.overview-container .btnOverviewText:focus-visible,
+.overview-container .btnOverviewText:active {
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+    background: transparent !important;
 }
 
 /* ==========================================
-   CYBER PHOENIX — GOLD SECTION SWEEP
-   Clean stationary gold line with moving light
+   CYBER PHOENIX — STEPPED POSTER FOOTER
+   Floating information shelf beneath artwork
    ========================================== */
 
-.sectionTitle,
-.sectionTitle-cards {
+.itemsContainer .cardBox {
+    position: relative !important;
+    padding-bottom: 0 !important;
+    overflow: visible !important;
+}
+
+/* Poster stays above the information shelf */
+.itemsContainer .cardImageContainer {
+    position: relative !important;
+    z-index: 2 !important;
+}
+
+/* Information shelf */
+.itemsContainer .cardText-first,
+.itemsContainer .cardText-secondary {
+    position: relative !important;
+    left: auto !important;
+    right: auto !important;
+    bottom: auto !important;
+    margin: 0 !important;
+    box-sizing: border-box !important;
+    background: #11100d !important;
+}
+
+/* Title section — first raised step */
+.itemsContainer .cardText-first {
+    margin: 0 5px !important;
+    padding: 9px 9px 4px !important;
+    border-top: 2px solid #c99f45 !important;
+    border-left: 1px solid rgba(255,214,90,.2) !important;
+    border-right: 1px solid rgba(255,214,90,.2) !important;
+    box-shadow: 0 -3px 9px rgba(255,190,35,.10) !important;
+}
+
+.itemsContainer .cardText-first button {
+    color: #ffd65a !important;
+    font-size: 12px !important;
+    font-weight: 700 !important;
+    white-space: normal !important;
+    display: -webkit-box !important;
+    -webkit-line-clamp: 2 !important;
+    -webkit-box-orient: vertical !important;
+    overflow: hidden !important;
+}
+
+/* Year and runtime — second step */
+.itemsContainer .cardText-secondary:not(.cardText-overview) {
+    margin: 0 5px !important;
+    padding: 2px 9px 7px !important;
+    color: #c9b98e !important;
+    font-size: 10px !important;
+    border-left: 1px solid rgba(255,214,90,.2) !important;
+    border-right: 1px solid rgba(255,214,90,.2) !important;
+}
+
+/* Synopsis — bottom step */
+.itemsContainer .cardText-overview {
+    height: 49px !important;
+    overflow: hidden !important;
+    margin: 0 5px !important;
+    padding: 6px 9px !important;
+    background: linear-gradient(145deg,#1b1913,#0b0b0b) !important;
+    border: 1px solid rgba(255,214,90,.2) !important;
+    border-top: 1px solid rgba(255,214,90,.35) !important;
+    box-shadow: 0 5px 10px rgba(0,0,0,.45) !important;
+}
+
+.itemsContainer .cardText-overview-text {
+    color: #c8c1ae !important;
+    font-size: 9px !important;
+    line-height: 1.4 !important;
+    display: -webkit-box !important;
+    -webkit-line-clamp: 2 !important;
+    -webkit-box-orient: vertical !important;
+    overflow: hidden !important;
+}
+
+/* Gentle lift when hovering */
+.itemsContainer .card {
+    transition: transform .25s ease !important;
+}
+
+.itemsContainer .card:hover .cardText-overview {
+    border-color: rgba(255,214,90,.55) !important;
+    box-shadow: 0 7px 15px rgba(0,0,0,.55),
+                0 0 8px rgba(255,190,35,.12) !important;
+}
+/* ==========================================
+   CYBER PHOENIX — 3D FLOATING INFO BAR
+   Raised metallic-gold / black finish
+   ========================================== */
+
+/* Main title plate */
+.cardBox .cardText-first {
     position: relative;
-    border-bottom: 1px solid rgba(201, 159, 69, 0.45) !important;
-    overflow: hidden;
+    z-index: 5;
+    margin: 8px 5px 0 !important;
+    padding: 10px 12px !important;
+
+    background: linear-gradient(
+        180deg,
+        #49402b 0%,
+        #211d15 16%,
+        #0b0b0b 58%,
+        #252016 100%
+    ) !important;
+
+    border: 1px solid rgba(255, 214, 90, .75) !important;
+    border-top: 2px solid #ffe7a0 !important;
+    border-radius: 5px !important;
+
+    box-shadow:
+        0 3px 0 #6e5019,
+        0 5px 0 #17130b,
+        0 9px 13px rgba(0, 0, 0, .85),
+        0 0 10px rgba(255, 190, 35, .22),
+        inset 0 1px 2px rgba(255, 255, 220, .35),
+        inset 0 -3px 5px rgba(0, 0, 0, .85) !important;
+
+    transform: perspective(500px) translateZ(8px);
+    transition: transform .25s ease, box-shadow .25s ease;
 }
 
-/* Moving gold highlight */
-.sectionTitle::before,
-.sectionTitle-cards::before {
-    content: "";
-    position: absolute;
-    bottom: -1px;
-    left: 0;
-    width: 22%;
-    height: 1px;
-    background: #ffd65a;
-    box-shadow: 0 0 3px rgba(255, 214, 90, 0.45);
-    animation: goldSectionSweep 6s linear infinite;
-    pointer-events: none;
+/* Gold title lettering */
+.cardBox .cardText-first button {
+    color: #ffe19a !important;
+    font-weight: 800 !important;
+    text-shadow:
+        0 1px 1px #000,
+        0 2px 4px rgba(0, 0, 0, .9) !important;
 }
 
-@keyframes goldSectionSweep {
-    0% {
-        transform: translateX(-110%);
-        opacity: 0;
-    }
-    12% {
-        opacity: 1;
-    }
-    85% {
-        opacity: 1;
-    }
-    100% {
-        transform: translateX(455%);
-        opacity: 0;
-    }
+/* Year and runtime — recessed lower step */
+.cardBox .cardText-secondary:not(.cardText-overview) {
+    position: relative;
+    z-index: 4;
+    margin: 0 9px !important;
+    padding: 6px 10px !important;
+
+    color: #d9c48d !important;
+    background: linear-gradient(
+        180deg,
+        #29251c,
+        #101010 75%,
+        #080808
+    ) !important;
+
+    border-left: 1px solid rgba(255, 214, 90, .5);
+    border-right: 1px solid rgba(255, 214, 90, .5);
+    border-bottom: 2px solid #8c6826;
+
+    box-shadow:
+        0 4px 7px rgba(0, 0, 0, .75),
+        inset 0 1px 2px rgba(255, 255, 255, .12);
+}
+
+/* Synopsis — bottom floating step */
+.cardBox .cardText-overview {
+    position: relative;
+    z-index: 3;
+    margin: 0 13px 7px !important;
+    padding: 8px 10px !important;
+
+    color: #d5d0c2 !important;
+    background: linear-gradient(
+        145deg,
+        #242321,
+        #0a0a0a 70%,
+        #151d28
+    ) !important;
+
+    border: 1px solid rgba(255, 214, 90, .32);
+    border-top: 1px solid rgba(255, 230, 160, .55);
+    border-radius: 0 0 5px 5px;
+
+    box-shadow:
+        0 5px 12px rgba(0, 0, 0, .85),
+        0 2px 0 rgba(30, 105, 160, .45),
+        inset 0 1px 3px rgba(255, 255, 255, .10),
+        inset 0 -3px 5px rgba(0, 0, 0, .8);
+}
+
+/* Lift the entire info assembly on hover */
+.cardBox:hover .cardText-first {
+    transform: perspective(500px) translateY(-3px) translateZ(12px);
+    box-shadow:
+        0 4px 0 #8d6825,
+        0 7px 0 #17130b,
+        0 13px 18px rgba(0, 0, 0, .9),
+        0 0 16px rgba(255, 190, 35, .32),
+        inset 0 1px 3px rgba(255, 255, 220, .45);
+}
+/* CYBER PHOENIX — 3D CHARCOAL GREY INFO BAR */
+
+.cardBox .cardText-first {
+    background: linear-gradient(
+        180deg,
+        #777777 0%,
+        #555555 45%,
+        #3c3c3c 100%
+    ) !important;
+    border-top: 1px solid rgba(255,255,255,.35) !important;
+    box-shadow:
+        inset 0 1px 2px rgba(255,255,255,.25),
+        inset 0 -3px 5px rgba(0,0,0,.45),
+        0 4px 8px rgba(0,0,0,.65) !important;
+}
+
+.cardBox .cardText-first button {
+    color: #fff1c2 !important;
+    text-shadow: 0 1px 2px rgba(0,0,0,.8);
+}
+
+.cardBox .cardText-secondary:not(.cardText-overview) {
+    background: linear-gradient(
+        180deg,
+        #555555 0%,
+        #414141 100%
+    ) !important;
+    color: #e0d7c4 !important;
+    box-shadow:
+        inset 0 1px 2px rgba(255,255,255,.15),
+        inset 0 -2px 4px rgba(0,0,0,.4) !important;
+}
+
+.cardBox .cardText-overview {
+    background: linear-gradient(
+        180deg,
+        #414141 0%,
+        #303030 100%
+    ) !important;
+    color: #e2e2e2 !important;
+    box-shadow:
+        inset 0 1px 3px rgba(255,255,255,.12),
+        inset 0 -3px 5px rgba(0,0,0,.5) !important;
+}
+/* REMOVE ORIGINAL BACKGROUND AROUND LINKED CARD ITEMS */
+
+.cardBox .cardText,
+.cardBox .cardText-first,
+.cardBox .cardText-secondary,
+.cardBox .cardText-overview,
+.cardBox .cardText button,
+.cardBox .cardText a {
+    background-color: transparent !important;
+}
+
+/* Restore the grey metallic layers */
+.cardBox .cardText-first {
+    background: linear-gradient(180deg, #777 0%, #555 45%, #3c3c3c 100%) !important;
+}
+
+.cardBox .cardText-secondary:not(.cardText-overview) {
+    background: linear-gradient(180deg, #555 0%, #414141 100%) !important;
+}
+
+.cardBox .cardText-overview {
+    background: linear-gradient(180deg, #414141 0%, #303030 100%) !important;
+}
+/* CYBER PHOENIX — CRISP, HIGH-CONTRAST CARD TITLES */
+
+.cardBox .cardText-first button,
+.cardBox .cardText-first a {
+    color: #fff8e6 !important;
+    font-family: "Segoe UI Variable", "Segoe UI", sans-serif !important;
+    font-size: 1em !important;
+    font-weight: 700 !important;
+    letter-spacing: .25px !important;
+    line-height: 1.35 !important;
+    text-shadow:
+        0 1px 1px rgba(0,0,0,.95),
+        0 2px 3px rgba(0,0,0,.65) !important;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Keep title text clean on hover */
+.cardBox:hover .cardText-first button,
+.cardBox:hover .cardText-first a {
+    color: #ffffff !important;
+    text-shadow: 0 1px 3px rgba(0,0,0,.9) !important;
+}
+
+/* Prevent title clipping */
+.cardBox .cardText-first {
+    overflow: visible !important;
+}
+/* CYBER PHOENIX — CENTERED CARD TITLES */
+
+.cardBox .cardText-first {
+    text-align: center !important;
+}
+
+.cardBox .cardText-first button,
+.cardBox .cardText-first a {
+    display: block !important;
+    width: 100% !important;
+    text-align: center !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+/* CYBER PHOENIX — ONE CONTINUOUS 3D INFO PANEL */
+
+/* All information fields share one surface */
+.cardBox .cardText-first,
+.cardBox .cardText-secondary:not(.cardText-overview),
+.cardBox .cardText-overview {
+    background: #484848 !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
+
+/* One raised top edge */
+.cardBox .cardText-first {
+    background: linear-gradient(
+        180deg,
+        #707070 0%,
+        #484848 100%
+    ) !important;
+
+    border-top: 1px solid rgba(255,255,255,.3) !important;
+
+    box-shadow:
+        inset 0 2px 3px rgba(255,255,255,.16),
+        0 4px 8px rgba(0,0,0,.45) !important;
+}
+
+/* Additional fields blend into the same panel */
+.cardBox .cardText-secondary:not(.cardText-overview),
+.cardBox .cardText-overview {
+    background: #484848 !important;
+    box-shadow: none !important;
+}
+
+/* One finished lower edge */
+.cardBox .cardText-overview:last-child {
+    border-bottom: 1px solid rgba(0,0,0,.45) !important;
+    box-shadow:
+        inset 0 -3px 5px rgba(0,0,0,.22) !important;
+}
+/* CYBER PHOENIX — TITLE + YEAR AS ONE MAIN STEP */
+
+/* Main title plate */
+.cardBox .cardText-first {
+    background: linear-gradient(
+        180deg,
+        #777777 0%,
+        #555555 55%,
+        #484848 100%
+    ) !important;
+    border: none !important;
+    border-radius: 0 !important;
+    margin-bottom: 0 !important;
+    padding-bottom: 2px !important;
+    box-shadow:
+        inset 0 2px 3px rgba(255,255,255,.18),
+        0 4px 8px rgba(0,0,0,.45) !important;
+}
+
+/* Year and runtime become the continuation of the title plate */
+.cardBox .cardText-first + .cardText-secondary {
+    background: #484848 !important;
+    border: none !important;
+    border-radius: 0 !important;
+    margin-top: 0 !important;
+    padding-top: 2px !important;
+    padding-bottom: 8px !important;
+    text-align: center !important;
+    color: #f0e6d0 !important;
+    box-shadow: none !important;
+}
+
+/* Overview remains on the same continuous panel */
+.cardBox .cardText-overview {
+    background: #484848 !important;
+    border: none !important;
+    margin-top: 0 !important;
+    box-shadow: none !important;
 }
